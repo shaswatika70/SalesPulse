@@ -1,0 +1,103 @@
+/* SalesPulse design tokens and global styles */
+:root {
+  /* Colors */
+  --deep-blue-900: #0b1f3a;
+  --deep-blue-800: #10294d;
+  --deep-blue-700: #16345e;
+  --deep-blue-600: #1d4478;
+  --deep-blue-500: #255a97;
+  --deep-blue-100: #d6e2f2;
+  --deep-blue-50: #eaf0f8;
+
+  --orange-600: #d97706;
+  --orange-500: #f08c1d;
+  --orange-400: #f7a94a;
+  --orange-100: #fdeacc;
+  --orange-50: #fff6e8;
+
+  --success-600: #15803d;
+  --success-100: #dcf3e3;
+  --warning-600: #b45309;
+  --warning-100: #fdeacc;
+  --danger-600: #b91c1c;
+  --danger-100: #fbdcdc;
+
+  --grey-900: #111827;
+  --grey-700: #374151;
+  --grey-600: #4b5563;
+  --grey-500: #6b7280;
+  --grey-400: #9ca3af;
+  --grey-300: #d1d5db;
+  --grey-200: #e5e7eb;
+  --grey-100: #f3f4f6;
+  --grey-50: #f8f9fb;
+
+  --white: #ffffff;
+
+  /* Typography */
+  --font-body: 'Segoe UI', 'Inter', system-ui, -apple-system, sans-serif;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+
+  --shadow-sm: 0 1px 3px rgba(11, 31, 58, 0.08);
+  --shadow-md: 0 4px 14px rgba(11, 31, 58, 0.1);
+  --shadow-lg: 0 12px 32px rgba(11, 31, 58, 0.18);
+
+  --sidebar-width: 248px;
+  --sidebar-collapsed: 72px;
+  --header-height: 64px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--grey-50);
+  color: var(--grey-900);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4 {
+  line-height: 1.2;
+  margin: 0;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--grey-300);
+  border-radius: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}

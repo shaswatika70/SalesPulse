@@ -1,0 +1,34 @@
+.app-layout {
+  min-height: 100vh;
+}
+
+.app-layout__main {
+  margin-left: var(--sidebar-width);
+  transition: margin-left 0.2s ease;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-layout__main--collapsed {
+  margin-left: var(--sidebar-collapsed);
+}
+
+.app-layout__content {
+  flex: 1;
+  padding: 24px;
+  max-width: 1400px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+@media (max-width: 900px) {
+  .app-layout__main,
+  .app-layout__main--collapsed {
+    margin-left: 0;
+  }
+
+  .app-layout__content {
+    padding: 16px;
+  }
+}
